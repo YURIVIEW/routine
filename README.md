@@ -39,6 +39,7 @@
 | `manifest.json` | 홈 화면 추가용 웹앱 매니페스트 |
 | `sw.js` | 오프라인에서도 열리게 해 주는 서비스 워커 (네트워크 우선, 실패 시 캐시) |
 | `icon.svg`, `icon-192.png`, `icon-512.png`, `apple-touch-icon.png` | 앱 아이콘 |
+| `make_icons.py` | 앱 아이콘 PNG를 다시 만들 때 쓰는 스크립트 (Pillow) |
 | `README.md` | 이 문서 |
 
 ## 개발 메모
