@@ -1,5 +1,5 @@
 /* 루인·아인의 루틴 — 간단 오프라인 서비스 워커 (네트워크 우선, 실패 시 캐시) */
-const CACHE = 'kids-routine-v1';
+const CACHE = 'kids-routine-v2';
 const ASSETS = [
   './',
   './index.html',
