@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8CCBFF"/>
+      <stop offset="1" stop-color="#2F7BFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <g fill="#FFFFFF" opacity="0.28">
+    <ellipse cx="112" cy="110" rx="74" ry="24"/>
+    <ellipse cx="158" cy="94" rx="44" ry="20"/>
+    <ellipse cx="420" cy="424" rx="84" ry="26"/>
+    <ellipse cx="376" cy="408" rx="46" ry="20"/>
+  </g>
+
+  <!-- white card -->
+  <rect x="94" y="158" width="324" height="220" rx="64" fill="#FFFFFF" opacity="0.97"/>
+
+  <!-- blue car -->
+  <ellipse cx="256" cy="346" rx="120" ry="10" fill="rgba(23,51,90,0.12)"/>
+  <path d="M182 266 C188 242 205 226 226 221 C234 219 240 219 248 219 L296 219 C307 219 313 221 322 227 C334 236 344 248 348 266 Z" fill="#2F7BFF"/>
+  <path d="M207 259 C211 243 220 233 233 230 L253 230 L253 259 Z" fill="#C4E2FF"/>
+  <path d="M262 230 L283 230 C295 233 306 241 315 250 C320 255 324 258 328 260 L262 259 Z" fill="#C4E2FF"/>
+  <rect x="141" y="265" width="232" height="54" rx="26" fill="#3182F6"/>
+  <rect x="152" y="274" width="208" height="8" rx="4" fill="#6FAAFF" opacity="0.55"/>
+  <rect x="141" y="280" width="7" height="13" rx="3.5" fill="#FF8A8A"/>
+  <circle cx="364" cy="286" r="6.5" fill="#FFE066"/>
+  <circle cx="314" cy="292" r="9.5" fill="#FFFFFF"/>
+  <circle cx="340" cy="292" r="9.5" fill="#FFFFFF"/>
+  <circle cx="316.5" cy="294.5" r="4.2" fill="#17335A"/>
+  <circle cx="342.5" cy="294.5" r="4.2" fill="#17335A"/>
+  <path d="M316 302 Q327 309 338 302" stroke="#FFFFFF" stroke-width="3.6" fill="none" stroke-linecap="round"/>
+  <g>
+    <circle cx="196" cy="318" r="20" fill="#1C2B45"/>
+    <circle cx="196" cy="318" r="10.5" fill="#D7E6F7"/>
+    <path d="M196 308.5 V327.5 M186.5 318 H205.5" stroke="#9DB6D9" stroke-width="3.2" stroke-linecap="round"/>
+    <circle cx="196" cy="318" r="3.6" fill="#7EA5D8"/>
+  </g>
+  <g>
+    <circle cx="318" cy="318" r="20" fill="#1C2B45"/>
+    <circle cx="318" cy="318" r="10.5" fill="#D7E6F7"/>
+    <path d="M318 308.5 V327.5 M308.5 318 H327.5" stroke="#9DB6D9" stroke-width="3.2" stroke-linecap="round"/>
+    <circle cx="318" cy="318" r="3.6" fill="#7EA5D8"/>
+  </g>
+
+  <!-- star -->
+  <path d="M368 100 L379.8 123.8 L406 127.6 L385.1 145.6 L391.5 172.4 L368 158 L344.5 172.4 L350.9 145.6 L330 127.6 L356.2 123.8 Z" fill="#FFD43B" stroke="#FFFFFF" stroke-width="10" stroke-linejoin="round"/>
+</svg>
